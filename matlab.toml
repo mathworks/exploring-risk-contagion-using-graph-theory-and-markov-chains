@@ -1,0 +1,54 @@
+name = "Risk Contagion"
+
+[folders]
+path = [
+    ".",
+    "tbx",
+    "tbx/riskContagion",
+    "tests",
+]
+test = [
+    "tests",
+]
+
+[project.labels.Classification]
+Test = [
+    "tests/*.m",
+]
+Design = [
+    "buildfile.m",
+    "tbx/riskContagion/*.m",
+    "tbx/riskContagion/MidCapData.mat",
+]
+Artifact = [
+    "Article.docx",
+    "tbx/riskContagion/RiskContagion.pdf",
+]
+
+[[package]]
+name = "Risk_Contagion"
+version = "1.2.9"
+id = "fbd09245-4cb5-4582-a22a-3fd949643436"
+display-name = "Risk Contagion"
+description = "This example shows how to analyze aspects of risk contagion in financial time series using mathematical tools such as graph theory and Markov chains. The toolbox contains the code and examples for the technical article 'Exploring Risk Contagion Using Graph Theory and Markov Chains'."
+summary = "Exploring Risk Contagion Using Graph Theory and Markov Chains"
+preview-image-file = "./readme/HistoricalMarkovChain.png"
+output-file-name = "Risk_Contagion.mltbx"
+output-folder = "./releases"
+use-license-bsd = true
+release-compatibility = ">=25.1.*"
+supported-platforms = [
+    "windows",
+    "linux",
+    "macos",
+    "matlabonline",
+]
+product-dependencies = [
+    "MATLAB",
+    "Statistics and Machine Learning Toolbox",
+]
+package-root = "./tbx"
+provider.name = "Ken Deeley"
+provider.email = "kdeeley@mathworks.com"
+provider.organization = "MathWorks"
+provider.url = "https://github.com/mathworks/exploring-risk-contagion-using-graph-theory-and-markov-chains"

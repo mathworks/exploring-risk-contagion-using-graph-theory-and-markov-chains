@@ -1,7 +1,7 @@
 # Exploring Risk Contagion Using Graph Theory and Markov Chains
 
 [![View Exploring Risk Contagion Using Graph Theory and Markov Chains on File Exchange](readme/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/57046-exploring-risk-contagion-using-graph-theory-markov-chains)
-[![Open in MATLAB Online](readme/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=mathworks/exploring-risk-contagion-using-graph-theory-and-markov-chains&project=RiskContagion.prj&file=tbx/riskContagion/RiskContagion.m)
+[![Open in MATLAB Online](readme/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=mathworks/exploring-risk-contagion-using-graph-theory-and-markov-chains&project=matlab.toml&file=tbx/riskContagion/RiskContagion.m)
 [![Risk Contagion Actions](https://github.com/mathworks/exploring-risk-contagion-using-graph-theory-and-markov-chains/actions/workflows/risk-contagion-ci.yml/badge.svg)](https://github.com/mathworks/exploring-risk-contagion-using-graph-theory-and-markov-chains/actions/workflows/risk-contagion-ci.yml)
 
 Recent financial crises and periods of market volatility have heightened awareness of risk contagion and systemic risk among financial analysts. As a result, financial professionals are often tasked with constructing and analyzing models that will yield insight into the potential impact of risk on investments, portfolios, and business operations.
@@ -18,14 +18,17 @@ This code, along with the corresponding [technical article](https://uk.mathworks
 ![](readme/HistoricalMarkovChain.png)
 
 ## Installation and Getting Started
+
 The examples are provided as a [MATLAB toolbox](https://www.mathworks.com/help/matlab/matlab_prog/create-and-share-custom-matlab-toolboxes.html).
-1. Download the toolbox installer (the `Risk_Contagion.mltbx` file) from the `Releases` section on GitHub.
-2. Double-click on the `Risk_Contagion.mltbx` file to install the toolbox.
-3. Open the main example script: `>> edit RiskContagion`
+
+1. Download the latest toolbox file ([`Risk_Contagion.mltbx`](https://github.com/mathworks/exploring-risk-contagion-using-graph-theory-and-markov-chains/releases/latest/download/Risk_Contagion.mltbx)), or an earlier version from the [Releases](https://github.com/mathworks/exploring-risk-contagion-using-graph-theory-and-markov-chains/releases) section on GitHub.
+2. Double-click on the toolbox installer (the `Risk_Contagion.mltbx` file) to install the toolbox.
+3. Verify the toolbox installation by entering `>> ver riskContagion` at the MATLAB command line.
+4. Open the main example script by entering `>> edit RiskContagion` at the MATLAB command line.
 
 ### [MathWorks&reg;](https://www.mathworks.com) Product Requirements
 
-This example requires MATLAB R2025a or a later release.
+The installed toolbox requires MATLAB R2025a or a later release.
 - [MATLAB&reg;](https://www.mathworks.com/products/matlab.html)
 - [Statistics and Machine Learning Toolbox&trade;](https://www.mathworks.com/products/statistics.html)
 - [Parallel Computing Toolbox&trade;](https://www.mathworks.com/products/parallel-computing.html) (Optional)
