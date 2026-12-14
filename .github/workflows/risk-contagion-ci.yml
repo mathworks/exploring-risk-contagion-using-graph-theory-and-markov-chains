@@ -35,6 +35,7 @@ jobs:
           products: >            
             MATLAB            
             Statistics_and_Machine_Learning_Toolbox
+            Financial_Toolbox
             Parallel_Computing_Toolbox
           release: ${{ matrix.matlab-version }}
 
@@ -68,6 +69,7 @@ jobs:
         products: >
             MATLAB            
             Statistics_and_Machine_Learning_Toolbox
+            Financial_Toolbox
             Parallel_Computing_Toolbox
 
     - name: Package toolbox

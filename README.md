@@ -31,6 +31,7 @@ The examples are provided as a [MATLAB toolbox](https://www.mathworks.com/help/m
 The installed toolbox requires MATLAB R2025a or a later release.
 - [MATLAB&reg;](https://www.mathworks.com/products/matlab.html)
 - [Statistics and Machine Learning Toolbox&trade;](https://www.mathworks.com/products/statistics.html)
+- [Financial Toolbox&trade;](https://www.mathworks.com/products/finance.html)
 - [Parallel Computing Toolbox&trade;](https://www.mathworks.com/products/parallel-computing.html) (Optional)
 
 ## License

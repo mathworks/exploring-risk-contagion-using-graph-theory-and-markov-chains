@@ -15,15 +15,6 @@ test = [
 Test = [
     "tests/*.m",
 ]
-Design = [
-    "buildfile.m",
-    "tbx/riskContagion/*.m",
-    "tbx/riskContagion/MidCapData.mat",
-]
-Artifact = [
-    "Article.docx",
-    "tbx/riskContagion/RiskContagion.pdf",
-]
 
 [[package]]
 name = "Risk_Contagion"
@@ -46,6 +37,7 @@ supported-platforms = [
 product-dependencies = [
     "MATLAB",
     "Statistics and Machine Learning Toolbox",
+    "Financial Toolbox",
 ]
 package-root = "./tbx"
 provider.name = "Ken Deeley"

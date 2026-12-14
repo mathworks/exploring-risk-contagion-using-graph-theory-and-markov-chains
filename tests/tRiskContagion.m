@@ -17,19 +17,18 @@ classdef tRiskContagion < matlab.unittest.TestCase
 
         function tScriptIsWarningFree( testCase )
 
-            try
-                RiskContagion
-                success = true;
-            catch
-                success = false;
-            end % try/catch
-            
-            testCase.verifyTrue( success, ...
-                "The main example script did not run " + ...
-                "without errors." )
+            f = @() runScript();
+            testCase.verifyWarningFree( f, ...
+                "The main example script was not warning-free." )
 
         end % tScriptIsWarningFree
 
     end % methods ( Test )
 
 end % classdef
+
+function runScript()
+
+RiskContagion
+
+end % runScript
