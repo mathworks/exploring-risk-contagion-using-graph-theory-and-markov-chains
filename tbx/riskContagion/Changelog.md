@@ -1,5 +1,9 @@
 # Release notes
 
+## Version 1.2.10
+
+* Updated the toolbox package ID
+
 ## Version 1.2.9
 
 * Migrated project and toolbox metadata to `matlab.toml`

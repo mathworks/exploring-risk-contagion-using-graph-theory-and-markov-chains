@@ -18,8 +18,8 @@ Test = [
 
 [[package]]
 name = "Risk_Contagion"
-version = "1.2.9"
-id = "fbd09245-4cb5-4582-a22a-3fd949643436"
+version = "1.2.10"
+id = "425a9a0d-1bbd-4ece-8622-a0dc1d179a1c"
 display-name = "Risk Contagion"
 description = "This example shows how to analyze aspects of risk contagion in financial time series using mathematical tools such as graph theory and Markov chains. The toolbox contains the code and examples for the technical article 'Exploring Risk Contagion Using Graph Theory and Markov Chains'."
 summary = "Exploring Risk Contagion Using Graph Theory and Markov Chains"
